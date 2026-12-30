@@ -1,0 +1,1 @@
+{"name": "ESZ Learning Hub", "short_name": "ESZ Hub", "display": "standalone", "start_url": "./", "scope": "./", "background_color": "#f5f7f6", "theme_color": "#11665a", "icons": [{"src": "192.png", "sizes": "192x192", "type": "image/png"}, {"src": "512.png", "sizes": "512x512", "type": "image/png"}]}
